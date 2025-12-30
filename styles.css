@@ -340,3 +340,20 @@ p {
   border-radius: 8px;
   padding: 20px 0;
 }
+
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--primary);
+  color: var(--shades);
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: rgb(150, 140, 200);
+}
